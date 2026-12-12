@@ -1,0 +1,35 @@
+# Local Python and test artifacts
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+build/
+dist/
+*.egg-info/
+
+# Organizer materials and data-bearing outputs stay local
+/finance-ml-challenge-participants-main/
+/cleaned_data/
+/reports/
+/results/
+/models/
+/cache/
+
+# Credentials, logs, editor settings and temporary files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.tmp
+*.part
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

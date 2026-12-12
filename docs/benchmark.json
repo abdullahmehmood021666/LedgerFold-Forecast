@@ -1,0 +1,69 @@
+{
+  "participant_kit": {
+    "url": "https://github.com/WaqasIshaque1/finance-ml-challenge-participants",
+    "commit": "6a5e06a9917285b0f70bedf268ffe38997234bad",
+    "sha256": {
+      "README.md": "b72684be9a3ece9475ff1055bf9d2d123264f57187b7120816fd97faa05b3294",
+      "bonds.csv": "52b1500d5bddc09a851f2803646167bb0ad9f540dc84334b37e75c3e09d0c621",
+      "data_dictionary.md": "8b3ae18d151cdae77b1cee53aab972594a09475f2d0aed043a82cd1872d26379",
+      "fundamentals.csv": "ef844d75e390ef9a3af9c0d9e2dee5e1f9cf5430771f8bd07448c987f8d02446",
+      "lecture_links.md": "f29cd94d1c1e9aba455a403ce1bcab6b270ff722dc13ca88c4fab95e7f7f71f1",
+      "loans.csv": "4991f7d71cf4fc991f52f78b2a1354a9505bdfc3106385558cae7bf237d0813b",
+      "macro_sector_sales.csv": "9eda40d8ea43df81df3cda7341e137d18d8d710c8a1b01d1ca6288e285971e27",
+      "questions.csv": "e2447ce61510922f9cdb277ccbae3fc2240a5a949c54d9ec8a0b79a41c106940",
+      "starter_baseline.py": "25e373316499bfdc358d5efbe29abf6da346ba51fc2c78a658cda4eca8ae18fd",
+      "stock_prices.csv": "0570240465b0b05348d1537951ce5897606b08dde31910feb569726ee8e4ee22",
+      "submission_template.csv": "377b37982355d71efc4f76da04d9273ef82a167154ad4cd9900c29a170e140c9"
+    }
+  },
+  "verified_submission": {
+    "answers": 250,
+    "sha256": "33d8178f6b49f9accecdc08769fa7db20cc608670aa67a3337246b6a5f877124",
+    "encoding": "UTF-8",
+    "line_endings": "CRLF",
+    "answer_decimal_places": 10,
+    "methods": {
+      "S1": "amortization",
+      "S2": "spread_rating_asof_price_weighted",
+      "S3": "relative_factor_ridge",
+      "S4": "weighted_level_65",
+      "S5": "shared_log_macro"
+    }
+  },
+  "historical_validation": {
+    "mean_subject_nrmse": 0.22389533798306985,
+    "first_attempt_mean_subject_nrmse": 0.22577568367786674,
+    "subjects": {
+      "S1": {
+        "mean_fold_nrmse": 0.0,
+        "pooled_rmse": 0.0,
+        "holdout_rows": 1612,
+        "folds": 4
+      },
+      "S2": {
+        "mean_fold_nrmse": 0.0303595062757328,
+        "pooled_rmse": 0.4114941377714442,
+        "holdout_rows": 301,
+        "folds": 4
+      },
+      "S3": {
+        "mean_fold_nrmse": 0.8809407276669913,
+        "pooled_rmse": 7.262646946985752,
+        "holdout_rows": 900,
+        "folds": 6
+      },
+      "S4": {
+        "mean_fold_nrmse": 0.0820517650716425,
+        "pooled_rmse": 225.2861928303876,
+        "holdout_rows": 600,
+        "folds": 4
+      },
+      "S5": {
+        "mean_fold_nrmse": 0.1261246909009827,
+        "pooled_rmse": 281.6186966193721,
+        "holdout_rows": 576,
+        "folds": 4
+      }
+    }
+  }
+}
