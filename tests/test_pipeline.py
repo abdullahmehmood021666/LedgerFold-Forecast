@@ -1,5 +1,6 @@
 """Exercise release-critical paths without competition files or model weights."""
 
+import hashlib
 import tempfile
 import unittest
 from pathlib import Path
@@ -59,6 +60,20 @@ class TimingAndRetrievalTests(unittest.TestCase):
 
 
 class DeliveryTests(unittest.TestCase):
+    def test_portable_replay_allows_only_small_errors_against_the_locked_archive(self):
+        answers = pd.DataFrame({"answer": [1.25, 75.0]}, index=pd.Index(["a", "b"], name="question_id"))
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "submission.csv"
+            answers.to_csv(path)
+            checksum = hashlib.sha256(path.read_bytes()).hexdigest()
+            self.assertAlmostEqual(main.portable_replay_error(answers + 1e-10, path, checksum), 1e-10, places=12)
+            for candidate in (answers + 1e-4, answers.iloc[::-1]):
+                with self.assertRaises(ValueError):
+                    main.portable_replay_error(candidate, path, checksum)
+            path.write_bytes(path.read_bytes() + b"\n")
+            with self.assertRaises(ValueError):
+                main.portable_replay_error(answers, path, checksum)
+
     def test_submission_validator_accepts_order_and_rejects_nonfinite(self):
         ids = [f"fixture-{n}" for n in range(250)]
         with tempfile.TemporaryDirectory() as temporary:

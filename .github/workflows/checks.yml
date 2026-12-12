@@ -20,5 +20,5 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python scripts/verify_artifacts.py
       - run: python main.py --verify
-      - run: python main.py --replay-verified
+      - run: python main.py --replay-numeric
       - run: git diff --exit-code -- finance-ml-challenge-participants-main cleaned_data reports results

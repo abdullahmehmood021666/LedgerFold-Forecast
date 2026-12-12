@@ -87,7 +87,7 @@ py -3.10 -m venv .venv
 .\.venv\Scripts\python.exe main.py --replay-verified
 ```
 
-The artifact verifier checks the original kit, cleaned data, reports, and rollback snapshots. The read-only replay recomputes the 250 forecasts in memory and verifies their CSV SHA-256. Use a scratch checkout to regenerate outputs because the full pipeline writes into the tracked data and reports directories. Numeric verification and replay require no model downloads.
+The artifact verifier checks the original kit, cleaned data, reports, and rollback snapshots. The read-only replay recomputes the 250 forecasts in memory and verifies their CSV SHA-256 on the reference machine. CI uses `--replay-numeric` to compare every answer with the checksum-verified archive to an absolute tolerance of `1e-8` and report any non-exact result. Use a scratch checkout to regenerate outputs because the full pipeline writes into the tracked data and reports directories. Numeric verification and replay require no model downloads.
 
 | Command | Purpose |
 |---|---|

@@ -12,6 +12,7 @@
 - Run `python -m pip check` and `python -m unittest discover -s tests -v` for code changes. Tests should use independent synthetic fixtures and stay runnable without the organizer kit.
 - Run `python scripts/verify_artifacts.py` before releasing artifact changes. Refresh the manifest only after reviewing intended changes. The verifier rejects mismatches in the original participant files and the exact submission.
 - With the original kit present, run `python main.py --replay-verified` before changing or releasing numeric paths. Use `python main.py --verify` for an existing submission. Keep `docs/benchmark.json` as the frozen competition reference.
+- CI uses `python main.py --replay-numeric` to check portable replay against the exact archived file to an absolute tolerance of `1e-8`. Preserve strict checksum mode and report any non-exact replay.
 - Compare experiments on matched chronological holdouts. Record preprocessing boundaries, date ranges, per-fold metrics, and any independent confirmation. Use public scores only as context.
 - Preserve the exact competition submission, previous attempts, data, and per-question reports. When testing a changed pipeline, use an isolated workspace or the read-only replay. Report numerical drift explicitly.
 

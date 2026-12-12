@@ -6,7 +6,7 @@ Version numbers follow Semantic Versioning. Dates record the public packaging mi
 
 - Published the original competition kit, cleaned tables, unified CSV, release submission, experiment reports, and rollback records after the event.
 - Verified the official final private result of 10th of 21 with a displayed score of 0.1775. Added separate official and historical comparisons.
-- Added a byte-level artifact manifest and CI replay for all 250 predictions. The original submission and v1.0.0 tag retain their existing checksums and objects.
+- Added a byte-level artifact manifest and cross-runner numerical replay for all 250 predictions. Strict checksum replay is retained for exact reference verification. The original submission and v1.0.0 tag retain their existing checksums and objects.
 - Renamed the existing GitHub repository to LedgerFold-Forecast and updated its canonical links.
 
 ## [1.0.0] - 2026-12-12

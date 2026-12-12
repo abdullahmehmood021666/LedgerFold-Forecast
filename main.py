@@ -29,6 +29,7 @@ HISTORY = RESULTS / "archive"
 SUBMISSION = RESULTS / "submission.csv"
 KEYS = ["subject", "entity_id", "period"]
 BENCHMARK = ROOT / "docs" / "benchmark.json"
+PORTABLE_REPLAY_TOLERANCE = 1e-8
 
 
 def read_questions():
@@ -110,7 +111,23 @@ def attach_predictions(questions, estimates):
     return diagnostics
 
 
-def replay_verified():
+def portable_replay_error(answers, archive, expected_sha256):
+    """Check values against the locked CSV under a small absolute tolerance."""
+    if hashlib.sha256(archive.read_bytes()).hexdigest() != expected_sha256:
+        raise ValueError("The portable replay reference does not match the archived checksum")
+    reference = pd.read_csv(archive, index_col="question_id", dtype={"question_id": str}, float_precision="round_trip")
+    if not answers.index.equals(reference.index):
+        raise ValueError("Portable replay does not match archived question IDs and order")
+    error = (answers.answer - reference.answer).abs()
+    if not np.isfinite(error).all() or error.max() > PORTABLE_REPLAY_TOLERANCE:
+        raise ValueError(
+            f"Portable replay differs by up to {error.max():.12g}; "
+            f"allowed absolute error is {PORTABLE_REPLAY_TOLERANCE:.0e}"
+        )
+    return float(error.max())
+
+
+def replay_verified(portable=False):
     """Recompute the frozen competition CSV in memory using the original files."""
     benchmark = read_benchmark()
     submission = benchmark["verified_submission"]
@@ -134,9 +151,15 @@ def replay_verified():
     decimals = submission["answer_decimal_places"]
     lines = answers.to_csv(float_format=f"%.{decimals}f", lineterminator="\r\n")
     sha256 = hashlib.sha256(lines.encode("utf-8")).hexdigest()
-    if sha256 != submission["sha256"]:
+    matches_archive = sha256 == submission["sha256"]
+    if not matches_archive and not portable:
         raise ValueError(f"Replay produced {sha256} instead of the archived submission checksum")
-    return {"rows": len(answers), "sha256": sha256, "matches_archived_submission": True}
+    result = {"rows": len(answers), "sha256": sha256, "matches_archived_submission": matches_archive}
+    if portable:
+        archive = HISTORY / "submission_verified_before_last_check.csv"
+        result["max_absolute_error"] = portable_replay_error(answers, archive, submission["sha256"])
+        result["absolute_tolerance"] = PORTABLE_REPLAY_TOLERANCE
+    return result
 
 
 def main():
@@ -145,6 +168,7 @@ def main():
     exclusive.add_argument("--initial", action="store_true", help="Generate the quick submission without comparison")
     exclusive.add_argument("--verify", action="store_true", help="Verify the existing submission without regenerating it")
     exclusive.add_argument("--replay-verified", action="store_true", help="Reproduce the archived checksum without writing outputs")
+    exclusive.add_argument("--replay-numeric", action="store_true", help="Check read-only replay against archived numbers within 1e-8")
     parser.add_argument("--rag", action="store_true", help="Run the optional local Qwen router")
     parser.add_argument("--rag-limit", type=int, default=250, help="Maximum number of questions sent to local Qwen")
     args = parser.parse_args()
@@ -155,8 +179,8 @@ def main():
         return
     try:
         require_competition_inputs()
-        if args.replay_verified:
-            print(json.dumps(replay_verified(), indent=2))
+        if args.replay_verified or args.replay_numeric:
+            print(json.dumps(replay_verified(portable=args.replay_numeric), indent=2))
             return
     except ValueError as error:
         parser.error(str(error))
