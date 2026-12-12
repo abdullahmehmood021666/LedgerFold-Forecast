@@ -4,7 +4,7 @@
 
 ## Competition and objectives
 
-The competition provided five synthetic tables and 250 questions. The tasks covered loans, bonds, equity returns, company revenue, and sector sales. The pipeline targets three objectives: accurate answers in the requested units, validation that respects when information becomes available, and an auditable record of each data repair. [Organizer’s participant kit and rules](https://github.com/WaqasIshaque1/finance-ml-challenge-participants/tree/6a5e06a9917285b0f70bedf268ffe38997234bad)
+The competition provided five synthetic tables and 250 questions. The tasks covered loans, bonds, equity returns, company revenue, and sector sales. Optional language models had to run locally and stay below roughly 1.5 billion parameters. The pipeline targets accurate answers in the requested units, validation that respects information availability, and an auditable record of data repairs. [Organizer’s participant kit and rules](https://github.com/WaqasIshaque1/finance-ml-challenge-participants/tree/6a5e06a9917285b0f70bedf268ffe38997234bad)
 
 ## Architecture
 
@@ -41,7 +41,7 @@ The numeric path runs on CPU with Python, NumPy, pandas, SciPy, and scikit-learn
 - **Fit inside each fold.** Scalers, imputers, encoders, regressors, and spreads use training observations. Annual holdouts run from 2020 through 2023 for S1, S2, and S5. S3 uses six quarterly folds and a separate 2023Q4 confirmation. S4 uses four comparable Q1 holdouts.
 - **Compare against simple alternatives.** The experiment record covers cash-flow formulas, naive seasonal and mean forecasts, Ridge and boosting, shrinkage, robustness checks, and the final blend and bias tests. [Experiments and audit findings](docs/experiments.md)
 
-The competition scores each subject as RMSE divided by the population standard deviation of the actual answers, then averages the five subject scores equally. The historical benchmarks below average the normalized error across each subject’s chronological folds. Pooled RMSE is in that subject’s answer unit.
+The published score divides each subject’s RMSE by the standard deviation of its actual answers, then averages the five scores equally. The historical benchmarks below use the population standard deviation within each chronological holdout and average those normalized errors by subject. Pooled RMSE is in that subject’s answer unit.
 
 | Subject | Holdout rows | Pooled RMSE | Final historical NRMSE |
 |---|---:|---:|---:|
