@@ -1,0 +1,16 @@
+{
+  "rows": 250,
+  "unique_ids": 250,
+  "template_order": true,
+  "finite_answers": 250,
+  "methods": {
+    "S1": "amortization",
+    "S2": "spread_rating",
+    "S3": "expanding_mean",
+    "S4": "last_revenue",
+    "S5": "seasonal_naive"
+  },
+  "routing": {
+    "structured": 250
+  }
+}

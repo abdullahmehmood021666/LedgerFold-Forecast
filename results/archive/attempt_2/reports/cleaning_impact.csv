@@ -1,0 +1,4 @@
+subject,comparison,subset,rows,before_rmse,after_rmse,reduction
+S1,Rate unit normalization,Historical fraction-format loans,336,120140.27517193912,0.0,120140.27517193912
+S1,Date-based term recovery,Historical invalid term versus early-history median,101,615559.1489267811,0.0,615559.1489267811
+S2,As-of rating reconciliation with sensitivity weights,Chronological bond holdouts,301,0.9991351005724706,0.4114941377714442,0.5876409628010264

@@ -1,0 +1,7 @@
+{
+  "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "questions_routed": 250,
+  "status_counts": {
+    "local_qwen": 250
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "original_competition_sha256": {
+    "README.md": "b72684be9a3ece9475ff1055bf9d2d123264f57187b7120816fd97faa05b3294",
+    "bonds.csv": "52b1500d5bddc09a851f2803646167bb0ad9f540dc84334b37e75c3e09d0c621",
+    "data_dictionary.md": "8b3ae18d151cdae77b1cee53aab972594a09475f2d0aed043a82cd1872d26379",
+    "fundamentals.csv": "ef844d75e390ef9a3af9c0d9e2dee5e1f9cf5430771f8bd07448c987f8d02446",
+    "lecture_links.md": "f29cd94d1c1e9aba455a403ce1bcab6b270ff722dc13ca88c4fab95e7f7f71f1",
+    "loans.csv": "4991f7d71cf4fc991f52f78b2a1354a9505bdfc3106385558cae7bf237d0813b",
+    "macro_sector_sales.csv": "9eda40d8ea43df81df3cda7341e137d18d8d710c8a1b01d1ca6288e285971e27",
+    "questions.csv": "e2447ce61510922f9cdb277ccbae3fc2240a5a949c54d9ec8a0b79a41c106940",
+    "starter_baseline.py": "25e373316499bfdc358d5efbe29abf6da346ba51fc2c78a658cda4eca8ae18fd",
+    "stock_prices.csv": "0570240465b0b05348d1537951ce5897606b08dde31910feb569726ee8e4ee22",
+    "submission_template.csv": "377b37982355d71efc4f76da04d9273ef82a167154ad4cd9900c29a170e140c9"
+  },
+  "source_file_count_verified_against_copy": 94,
+  "archived_layout": "cache\\pre-migration\\finance-ml-challenge-participants-main",
+  "source_submission_sha256": "c70e7e11ffec79bdf0aa7bb02c3afafda4ce0cf4d6b5b77e3c956af94bb3c7e0"
+}

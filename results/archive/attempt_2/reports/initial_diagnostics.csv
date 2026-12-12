@@ -1,0 +1,251 @@
+question_id,subject,entity_id,period,answer,method,unit,routing
+Q001,S2,B0492,,95.54,spread_rating,price per 100 face value,structured
+Q002,S3,PK-0005,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q003,S1,L02579,,199525.67,amortization,PKR per month,structured
+Q004,S3,PK-0023,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q005,S4,PK-0144,2024Q1,917.057,last_revenue,PKR millions,structured
+Q006,S3,PK-0032,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q007,S2,B0559,,69.96,spread_rating,price per 100 face value,structured
+Q008,S3,PK-0046,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q009,S5,Autos,2024-03,7859.61,seasonal_naive,PKR millions,structured
+Q010,S3,PK-0011,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q011,S1,L02620,,80833.76,amortization,PKR per month,structured
+Q012,S4,PK-0082,2024Q1,1578.617,last_revenue,PKR millions,structured
+Q013,S1,L02700,,2701160.9,amortization,PKR per month,structured
+Q014,S5,Autos,2024-04,7589.69,seasonal_naive,PKR millions,structured
+Q015,S1,L02458,,197059.05,amortization,PKR per month,structured
+Q016,S5,Chemicals,2024-11,5312.41,seasonal_naive,PKR millions,structured
+Q017,S3,PK-0090,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q018,S3,PK-0054,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q019,S5,Banking,2024-07,6583.73,seasonal_naive,PKR millions,structured
+Q020,S1,L02496,,252222.78,amortization,PKR per month,structured
+Q021,S5,Steel,2024-11,3511.82,seasonal_naive,PKR millions,structured
+Q022,S2,B0506,,94.81,spread_rating,price per 100 face value,structured
+Q023,S3,PK-0078,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q024,S4,PK-0026,2024Q1,926.544,last_revenue,PKR millions,structured
+Q025,S2,B0569,,108.59,spread_rating,price per 100 face value,structured
+Q026,S3,PK-0129,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q027,S4,PK-0032,2024Q1,1317.995,last_revenue,PKR millions,structured
+Q028,S1,L02580,,561174.47,amortization,PKR per month,structured
+Q029,S1,L02575,,704355.78,amortization,PKR per month,structured
+Q030,S1,L02649,,150533.96,amortization,PKR per month,structured
+Q031,S3,PK-0092,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q032,S2,B0578,,100.23,spread_rating,price per 100 face value,structured
+Q033,S4,PK-0131,2024Q1,1273.944,last_revenue,PKR millions,structured
+Q034,S5,Technology,2024-10,10246.46,seasonal_naive,PKR millions,structured
+Q035,S2,B0493,,92.48,spread_rating,price per 100 face value,structured
+Q036,S5,Chemicals,2024-06,6154.48,seasonal_naive,PKR millions,structured
+Q037,S4,PK-0050,2024Q1,2660.674,last_revenue,PKR millions,structured
+Q038,S3,PK-0058,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q039,S1,L02414,,201915.14,amortization,PKR per month,structured
+Q040,S3,PK-0056,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q041,S3,PK-0029,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q042,S5,Food,2024-06,4704.24,seasonal_naive,PKR millions,structured
+Q043,S5,Autos,2024-02,8027.44,seasonal_naive,PKR millions,structured
+Q044,S4,PK-0107,2024Q1,2116.071,last_revenue,PKR millions,structured
+Q045,S3,PK-0049,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q046,S1,L02403,,378222.2,amortization,PKR per month,structured
+Q047,S1,L02683,,154696.41,amortization,PKR per month,structured
+Q048,S1,L02406,,2438300.48,amortization,PKR per month,structured
+Q049,S3,PK-0110,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q050,S3,PK-0066,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q051,S2,B0459,,96.22,spread_rating,price per 100 face value,structured
+Q052,S1,L02518,,169245.81,amortization,PKR per month,structured
+Q053,S2,B0533,,84.27,spread_rating,price per 100 face value,structured
+Q054,S5,Steel,2024-04,3348.55,seasonal_naive,PKR millions,structured
+Q055,S3,PK-0136,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q056,S2,B0465,,83.6,spread_rating,price per 100 face value,structured
+Q057,S4,PK-0059,2024Q1,984.947,last_revenue,PKR millions,structured
+Q058,S4,PK-0138,2024Q1,5001.955,last_revenue,PKR millions,structured
+Q059,S5,Food,2024-05,4745.28,seasonal_naive,PKR millions,structured
+Q060,S3,PK-0003,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q061,S5,Oil & Gas,2024-03,7000.38,seasonal_naive,PKR millions,structured
+Q062,S5,Power,2024-03,5814.81,seasonal_naive,PKR millions,structured
+Q063,S5,Technology,2024-03,10037.82,seasonal_naive,PKR millions,structured
+Q064,S2,B0582,,96.66,spread_rating,price per 100 face value,structured
+Q065,S2,B0538,,71.04,spread_rating,price per 100 face value,structured
+Q066,S5,Oil & Gas,2024-11,6749.35,seasonal_naive,PKR millions,structured
+Q067,S1,L02401,,101978.44,amortization,PKR per month,structured
+Q068,S4,PK-0060,2024Q1,1131.14,last_revenue,PKR millions,structured
+Q069,S2,B0597,,91.94,spread_rating,price per 100 face value,structured
+Q070,S5,Oil & Gas,2024-04,6928.53,seasonal_naive,PKR millions,structured
+Q071,S4,PK-0008,2024Q1,2653.093,last_revenue,PKR millions,structured
+Q072,S5,Autos,2024-07,7982.53,seasonal_naive,PKR millions,structured
+Q073,S3,PK-0039,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q074,S3,PK-0013,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q075,S3,PK-0061,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q076,S3,PK-0083,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q077,S4,PK-0001,2024Q1,2644.29,last_revenue,PKR millions,structured
+Q078,S4,PK-0080,2024Q1,3880.829,last_revenue,PKR millions,structured
+Q079,S2,B0562,,95.08,spread_rating,price per 100 face value,structured
+Q080,S2,B0502,,93.86,spread_rating,price per 100 face value,structured
+Q081,S5,Power,2024-02,5793.62,seasonal_naive,PKR millions,structured
+Q082,S4,PK-0119,2024Q1,8660.901,last_revenue,PKR millions,structured
+Q083,S1,L02680,,2786429.95,amortization,PKR per month,structured
+Q084,S5,Chemicals,2024-01,5308.99,seasonal_naive,PKR millions,structured
+Q085,S4,PK-0069,2024Q1,912.337,last_revenue,PKR millions,structured
+Q086,S2,B0526,,102.83,spread_rating,price per 100 face value,structured
+Q087,S2,B0591,,94.29,spread_rating,price per 100 face value,structured
+Q088,S5,Technology,2024-02,9960.14,seasonal_naive,PKR millions,structured
+Q089,S2,B0567,,80.56,spread_rating,price per 100 face value,structured
+Q090,S4,PK-0049,2024Q1,1985.202,last_revenue,PKR millions,structured
+Q091,S1,L02537,,210156.42,amortization,PKR per month,structured
+Q092,S4,PK-0142,2024Q1,1624.3063733333333,last_revenue,PKR millions,structured
+Q093,S5,Technology,2024-12,10490.8,seasonal_naive,PKR millions,structured
+Q094,S1,L02543,,382819.77,amortization,PKR per month,structured
+Q095,S2,B0530,,93.53,spread_rating,price per 100 face value,structured
+Q096,S3,PK-0047,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q097,S2,B0452,,75.99,spread_rating,price per 100 face value,structured
+Q098,S1,L02526,,382273.07,amortization,PKR per month,structured
+Q099,S1,L02491,,192945.36,amortization,PKR per month,structured
+Q100,S1,L02602,,95499.68,amortization,PKR per month,structured
+Q101,S3,PK-0002,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q102,S3,PK-0124,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q103,S2,B0596,,98.71,spread_rating,price per 100 face value,structured
+Q104,S1,L02692,,182324.23,amortization,PKR per month,structured
+Q105,S1,L02440,,544652.01,amortization,PKR per month,structured
+Q106,S3,PK-0038,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q107,S5,Pharma,2024-02,2111.58,seasonal_naive,PKR millions,structured
+Q108,S4,PK-0127,2024Q1,1022.47,last_revenue,PKR millions,structured
+Q109,S5,Pharma,2024-11,1949.63,seasonal_naive,PKR millions,structured
+Q110,S1,L02474,,3828940.58,amortization,PKR per month,structured
+Q111,S4,PK-0126,2024Q1,2585.652,last_revenue,PKR millions,structured
+Q112,S3,PK-0084,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q113,S3,PK-0074,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q114,S4,PK-0147,2024Q1,1159.719,last_revenue,PKR millions,structured
+Q115,S3,PK-0060,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q116,S3,PK-0037,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q117,S4,PK-0135,2024Q1,2286.0970133333335,last_revenue,PKR millions,structured
+Q118,S1,L02407,,600227.21,amortization,PKR per month,structured
+Q119,S4,PK-0098,2024Q1,7944.919,last_revenue,PKR millions,structured
+Q120,S4,PK-0109,2024Q1,2442.673,last_revenue,PKR millions,structured
+Q121,S3,PK-0117,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q122,S2,B0519,,75.85,spread_rating,price per 100 face value,structured
+Q123,S2,B0476,,83.63,spread_rating,price per 100 face value,structured
+Q124,S2,B0528,,77.23,spread_rating,price per 100 face value,structured
+Q125,S4,PK-0055,2024Q1,1424.738,last_revenue,PKR millions,structured
+Q126,S5,Power,2024-08,5598.21,seasonal_naive,PKR millions,structured
+Q127,S2,B0558,,96.28,spread_rating,price per 100 face value,structured
+Q128,S2,B0518,,100.68,spread_rating,price per 100 face value,structured
+Q129,S5,Textile,2024-03,6239.76,seasonal_naive,PKR millions,structured
+Q130,S3,PK-0040,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q131,S2,B0523,,102.86,spread_rating,price per 100 face value,structured
+Q132,S1,L02650,,763144.39,amortization,PKR per month,structured
+Q133,S1,L02556,,60119.86,amortization,PKR per month,structured
+Q134,S3,PK-0044,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q135,S5,Chemicals,2024-07,5713.74,seasonal_naive,PKR millions,structured
+Q136,S3,PK-0131,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q137,S4,PK-0083,2024Q1,1309.83,last_revenue,PKR millions,structured
+Q138,S1,L02550,,892711.85,amortization,PKR per month,structured
+Q139,S3,PK-0080,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q140,S3,PK-0122,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q141,S4,PK-0079,2024Q1,1391.4948266666665,last_revenue,PKR millions,structured
+Q142,S3,PK-0141,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q143,S1,L02691,,638052.27,amortization,PKR per month,structured
+Q144,S5,Pharma,2024-12,2208.17,seasonal_naive,PKR millions,structured
+Q145,S3,PK-0022,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q146,S4,PK-0034,2024Q1,1025.967,last_revenue,PKR millions,structured
+Q147,S5,Fertilizer,2024-11,4441.12,seasonal_naive,PKR millions,structured
+Q148,S5,Chemicals,2024-04,5766.18,seasonal_naive,PKR millions,structured
+Q149,S1,L02437,,293654.2,amortization,PKR per month,structured
+Q150,S5,Fertilizer,2024-08,4006.31,seasonal_naive,PKR millions,structured
+Q151,S5,Banking,2024-09,6081.09,seasonal_naive,PKR millions,structured
+Q152,S2,B0599,,94.43,spread_rating,price per 100 face value,structured
+Q153,S5,Textile,2024-08,5864.39,seasonal_naive,PKR millions,structured
+Q154,S5,Autos,2024-12,10105.83,seasonal_naive,PKR millions,structured
+Q155,S3,PK-0008,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q156,S4,PK-0011,2024Q1,554.5458666666666,last_revenue,PKR millions,structured
+Q157,S4,PK-0101,2024Q1,1711.255,last_revenue,PKR millions,structured
+Q158,S1,L02417,,219411.02,amortization,PKR per month,structured
+Q159,S1,L02444,,2522159.93,amortization,PKR per month,structured
+Q160,S4,PK-0056,2024Q1,1455.282,last_revenue,PKR millions,structured
+Q161,S1,L02495,,770960.31,amortization,PKR per month,structured
+Q162,S2,B0532,,107.27,spread_rating,price per 100 face value,structured
+Q163,S2,B0520,,95.52,spread_rating,price per 100 face value,structured
+Q164,S5,Technology,2024-08,10353.74,seasonal_naive,PKR millions,structured
+Q165,S4,PK-0007,2024Q1,6507.817,last_revenue,PKR millions,structured
+Q166,S5,Technology,2024-05,11693.33,seasonal_naive,PKR millions,structured
+Q167,S2,B0514,,98.71,spread_rating,price per 100 face value,structured
+Q168,S2,B0461,,99.48,spread_rating,price per 100 face value,structured
+Q169,S1,L02588,,58161.69,amortization,PKR per month,structured
+Q170,S2,B0557,,95.66,spread_rating,price per 100 face value,structured
+Q171,S2,B0501,,94.21,spread_rating,price per 100 face value,structured
+Q172,S2,B0508,,98.28,spread_rating,price per 100 face value,structured
+Q173,S5,Oil & Gas,2024-12,6256.56,seasonal_naive,PKR millions,structured
+Q174,S2,B0548,,114.59,spread_rating,price per 100 face value,structured
+Q175,S1,L02541,,884985.28,amortization,PKR per month,structured
+Q176,S1,L02493,,200254.35,amortization,PKR per month,structured
+Q177,S2,B0495,,90.4,spread_rating,price per 100 face value,structured
+Q178,S4,PK-0025,2024Q1,3045.1164,last_revenue,PKR millions,structured
+Q179,S2,B0487,,88.11,spread_rating,price per 100 face value,structured
+Q180,S2,B0592,,64.77,spread_rating,price per 100 face value,structured
+Q181,S1,L02420,,863872.35,amortization,PKR per month,structured
+Q182,S2,B0566,,87.81,spread_rating,price per 100 face value,structured
+Q183,S5,Banking,2024-06,6534.38,seasonal_naive,PKR millions,structured
+Q184,S5,Power,2024-06,5649.47,seasonal_naive,PKR millions,structured
+Q185,S2,B0483,,69.4,spread_rating,price per 100 face value,structured
+Q186,S1,L02494,,837465.33,amortization,PKR per month,structured
+Q187,S1,L02409,,534944.03,amortization,PKR per month,structured
+Q188,S1,L02419,,203187.78,amortization,PKR per month,structured
+Q189,S3,PK-0055,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q190,S1,L02681,,509491.66,amortization,PKR per month,structured
+Q191,S4,PK-0068,2024Q1,12673.007,last_revenue,PKR millions,structured
+Q192,S3,PK-0127,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q193,S3,PK-0096,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q194,S5,Cement,2024-07,12179.57,seasonal_naive,PKR millions,structured
+Q195,S2,B0570,,89.9,spread_rating,price per 100 face value,structured
+Q196,S2,B0594,,95.2,spread_rating,price per 100 face value,structured
+Q197,S3,PK-0042,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q198,S4,PK-0029,2024Q1,1029.749,last_revenue,PKR millions,structured
+Q199,S1,L02545,,413543.66,amortization,PKR per month,structured
+Q200,S1,L02672,,329058.94,amortization,PKR per month,structured
+Q201,S4,PK-0064,2024Q1,946.869,last_revenue,PKR millions,structured
+Q202,S4,PK-0121,2024Q1,3013.60256,last_revenue,PKR millions,structured
+Q203,S3,PK-0109,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q204,S5,Pharma,2024-01,2089.7,seasonal_naive,PKR millions,structured
+Q205,S5,Textile,2024-11,5784.69,seasonal_naive,PKR millions,structured
+Q206,S4,PK-0123,2024Q1,4514.051,last_revenue,PKR millions,structured
+Q207,S1,L02661,,131821.6,amortization,PKR per month,structured
+Q208,S2,B0489,,96.24,spread_rating,price per 100 face value,structured
+Q209,S1,L02533,,151016.08,amortization,PKR per month,structured
+Q210,S5,Fertilizer,2024-12,4743.89,seasonal_naive,PKR millions,structured
+Q211,S5,Cement,2024-10,10861.44,seasonal_naive,PKR millions,structured
+Q212,S3,PK-0031,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q213,S2,B0535,,97.58,spread_rating,price per 100 face value,structured
+Q214,S3,PK-0082,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q215,S4,PK-0014,2024Q1,904.819,last_revenue,PKR millions,structured
+Q216,S5,Oil & Gas,2024-01,6581.3,seasonal_naive,PKR millions,structured
+Q217,S4,PK-0117,2024Q1,460.4929333333333,last_revenue,PKR millions,structured
+Q218,S4,PK-0070,2024Q1,5277.02,last_revenue,PKR millions,structured
+Q219,S5,Power,2024-10,5981.1,seasonal_naive,PKR millions,structured
+Q220,S4,PK-0092,2024Q1,2918.797,last_revenue,PKR millions,structured
+Q221,S4,PK-0051,2024Q1,708.284,last_revenue,PKR millions,structured
+Q222,S5,Pharma,2024-10,1892.32,seasonal_naive,PKR millions,structured
+Q223,S3,PK-0104,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q224,S4,PK-0045,2024Q1,1661.281,last_revenue,PKR millions,structured
+Q225,S1,L02504,,150470.38,amortization,PKR per month,structured
+Q226,S1,L02582,,141412.99,amortization,PKR per month,structured
+Q227,S4,PK-0063,2024Q1,1975.403,last_revenue,PKR millions,structured
+Q228,S1,L02454,,353834.86,amortization,PKR per month,structured
+Q229,S4,PK-0145,2024Q1,1156.273,last_revenue,PKR millions,structured
+Q230,S2,B0490,,95.24,spread_rating,price per 100 face value,structured
+Q231,S4,PK-0140,2024Q1,2065.728,last_revenue,PKR millions,structured
+Q232,S5,Technology,2024-07,11306.71,seasonal_naive,PKR millions,structured
+Q233,S5,Autos,2024-10,9387.86,seasonal_naive,PKR millions,structured
+Q234,S4,PK-0057,2024Q1,2232.463,last_revenue,PKR millions,structured
+Q235,S3,PK-0016,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q236,S5,Steel,2024-07,3790.26,seasonal_naive,PKR millions,structured
+Q237,S4,PK-0111,2024Q1,2579.582,last_revenue,PKR millions,structured
+Q238,S4,PK-0084,2024Q1,902.4195733333332,last_revenue,PKR millions,structured
+Q239,S1,L02559,,180501.78,amortization,PKR per month,structured
+Q240,S5,Textile,2024-05,6208.31,seasonal_naive,PKR millions,structured
+Q241,S1,L02468,,53338.26,amortization,PKR per month,structured
+Q242,S2,B0524,,82.9,spread_rating,price per 100 face value,structured
+Q243,S2,B0525,,94.37,spread_rating,price per 100 face value,structured
+Q244,S3,PK-0073,2024Q1,2.313761449275362,expanding_mean,percentage points,structured
+Q245,S2,B0475,,85.97,spread_rating,price per 100 face value,structured
+Q246,S4,PK-0062,2024Q1,4366.872,last_revenue,PKR millions,structured
+Q247,S2,B0579,,88.7,spread_rating,price per 100 face value,structured
+Q248,S2,B0573,,89.23,spread_rating,price per 100 face value,structured
+Q249,S1,L02476,,264767.16,amortization,PKR per month,structured
+Q250,S3,PK-0125,2024Q1,2.313761449275362,expanding_mean,percentage points,structured

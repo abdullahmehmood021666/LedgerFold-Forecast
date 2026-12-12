@@ -1,4 +1,4 @@
-name: Data-free checks
+name: Verification
 
 on: [push, pull_request]
 
@@ -6,7 +6,7 @@ permissions:
   contents: read
 
 jobs:
-  unit-tests:
+  verify:
     runs-on: windows-latest
     timeout-minutes: 10
     steps:
@@ -18,3 +18,7 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m pip check
       - run: python -m unittest discover -s tests -v
+      - run: python scripts/verify_artifacts.py
+      - run: python main.py --verify
+      - run: python main.py --replay-verified
+      - run: git diff --exit-code -- finance-ml-challenge-participants-main cleaned_data reports results

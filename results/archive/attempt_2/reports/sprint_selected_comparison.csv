@@ -1,0 +1,6 @@
+subject,attempt_1_method,attempt_1_pooled_rmse,attempt_1_mean_nrmse,sprint_method,sprint_pooled_rmse,sprint_mean_nrmse
+S1,amortization,0.0,0.0,amortization,0.0,0.0
+S2,spread_rating_asof_price_weighted,0.4114941377714442,0.0303595062757328,spread_rating_asof_price_weighted,0.4114941377714442,0.030359506275732896
+S3,return_ridge_300,7.299589437006439,0.8854261550836462,return_ridge_300,7.299589437006439,0.8854261550836462
+S4,seasonal_boosting_ensemble,236.76218450753896,0.0869680661289719,weighted_level_65,225.28619283038756,0.08205176507164257
+S5,shared_log_macro,281.6186966193721,0.1261246909009827,shared_log_macro,281.6186966193721,0.1261246909009827

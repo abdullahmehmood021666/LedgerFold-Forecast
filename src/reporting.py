@@ -40,7 +40,8 @@ def update_delivery_reports(results, reports, metrics, status):
         "Normalized RMSE uses the population standard deviation within each chronological holdout. "
         "Pooled RMSE combines errors across the holdout observations.", "",
         "S4 historical scoring for USD reporters uses quarterly-average FX as a PKR proxy. "
-        "S5 uses the bundled macro scenario. The competition test score is unavailable locally.", "",
+        "S5 uses the bundled macro scenario. The [official final leaderboard](../docs/leaderboard.json) "
+        "records the competition score separately from these historical folds.", "",
         "## Submission and local routing", "",
         f"The latest verified submission contains {status['finite_answers']} finite answers in template order. "
         f"Its routing diagnostics recorded {diagnostics}.", "", rag, "",

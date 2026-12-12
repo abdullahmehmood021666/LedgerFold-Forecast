@@ -1,0 +1,25 @@
+FINANCE ML CHALLENGE — DATA TRAPS
+
+Identifiers and whitespace. Canonicalized 535 loan, 520 bond, 3,600 stock, and 455 fundamentals company identifiers to PK-NNNN. Examples include PK-0054 with trailing space, 45, PK0001, and a padded PK-0001. Surrounding whitespace affected 535 loan, 94 stock, and 96 fundamentals rows. Counts overlap with the identifier totals. The cleaned keys support unique entity and period matching. No exact duplicates or canonical-key conflicts were found.
+
+Mixed rate units. Normalized 387 loan rates and 126 bond coupons stored as fractions. Loan L00002 changed from 0.1589 to 15.89 percentage points, and bond B0002 from 0.13 to 13. On 336 historical fraction-coded loans, amortization RMSE fell from PKR 120,140.28 to zero after unit repair with correct terms.
+
+Invalid durations. Recovered 117 loan terms coded as -999 from valid contractual calendar dates. L00020 runs from 2022-01-12 to 2029-01-12, or 84 months. On 101 historical affected loans, date recovery reduced RMSE from PKR 615,559.15 under an early-history median-term substitute to zero.
+
+Payment target leakage. Annual debt service equals 12 times the monthly payment for all 2,400 labeled loans and is blank on 300 test loans. Excluded it from cleaned model context and prediction features. The starter also fits a company target mean and StandardScaler before splitting the same 2,400 labeled rows. The mean includes held-out labels, including each row's own label, and the scaler sees held-out inputs. Omitted the target aggregates and fit learned transforms inside chronological training folds. Independently, contractual amortization reproduced all 2,400 labeled loan payments to the cent.
+
+Forward-looking stock averages. All 3,600 supplied SMA rows match a centered five-quarter average within PKR 0.001. On 3,450 rows, that window contains at least one later close, which can reveal the target-period close. Replaced it with a trailing five-quarter mean ending at the observation quarter. Price-derived historical returns were aligned against the bundled labels within 0.01 percentage points. The discontinuity screen found no quarterly move of 40% or more, so no split adjustment was inferred.
+
+Stale bond ratings. Of 99 disagreements with the latest available company statement, 48 bonds had an older rating that could be replaced as of pricing, including 33 historical and 15 test bonds. B0558 changes from BB dated 2016-11-30 to BBB effective 2018-03-15. Rating reconciliation and price-sensitivity weighting lowered pooled holdout pricing RMSE from 0.999 to 0.411 per 100 face value.
+
+Financial missing markers. N/A occurs in 142 collateral and 129 COGS cells, and -- occurs in 73 equity cells. Parsed each as missing. Retained 77 zero collateral amounts as possible unsecured loans and excluded collateral from amortization. Imputation for fitted models uses training-fold values only.
+
+Revenue and income sentinels. Fundamentals contain 68 revenue and 133 net-income values coded as -999. Recovered 67 revenue cells using the adjacent previous row's already-realized next-quarter label, with matching company, currency, and quarter. One unrecoverable revenue and all sentinel income values remain missing. Labeled historical rows confirmed the target alignment where both revenue observations were available.
+
+Corrupted balance-sheet fields. There were 89 apparent zero-debt statements with assets exceeding equity beyond rounding. Restored debt as assets less equity using the synthetic identity corroborated by 3,438 populated positive-debt rows. Recovered 72 missing equities as assets less observed debt. One underdetermined debt/equity pair remains missing. These repairs apply to the supplied synthetic construction.
+
+Untrusted statement text. Six analyst notes contain instruction-like text, including purported system overrides and fixed-answer requests. Excluded the analyst-note field from model features and merged retrieval data. The audit preserves examples as data.
+
+Reporting currency and target availability. The fundamentals contain 552 USD statements across 23 companies. Preserve reporting units for model fitting and apply the bundled quarter-average USD/PKR to express answers in PKR millions. Historical PKR targets for USD reporters are proxies. Keep expected held-out labels blank: 300 loans, 150 bonds, 150 stock observations, 150 company statements, and 144 monthly sector observations.
+
+Evidence and remaining checks: see ../reports/audit.md, ../reports/cleaning_log.json, ../reports/cleaning_impact.csv, ../reports/fx_sensitivity.csv, and validation_summary.md. No additional dataset corruption was confirmed during the final model sprint.

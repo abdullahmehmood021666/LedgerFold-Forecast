@@ -1,0 +1,6 @@
+subject,attempt_2_method,attempt_2_pooled_rmse,attempt_2_mean_nrmse,final_method,final_pooled_rmse,final_mean_nrmse,changed_predictions
+S1,amortization,0.0,0.0,amortization,0.0,0.0,0
+S2,spread_rating_asof_price_weighted,0.4114941377714442,0.0303595062757328,spread_rating_asof_price_weighted,0.4114941377714442,0.030359506275732896,0
+S3,return_ridge_300,7.299589437006439,0.8854261550836462,relative_factor_ridge,7.262646946985752,0.8809407276669913,50
+S4,weighted_level_65,225.2861928303876,0.0820517650716425,weighted_level_65,225.28619283038756,0.08205176507164257,0
+S5,shared_log_macro,281.6186966193721,0.1261246909009827,shared_log_macro,281.6186966193721,0.1261246909009827,0

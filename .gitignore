@@ -11,11 +11,7 @@ build/
 dist/
 *.egg-info/
 
-# Organizer materials and data-bearing outputs stay local
-/finance-ml-challenge-participants-main/
-/cleaned_data/
-/reports/
-/results/
+# Restorable model dependencies and workstation-only caches
 /models/
 /cache/
 

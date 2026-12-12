@@ -10,12 +10,14 @@
 ## Checks and experiment records
 
 - Run `python -m pip check` and `python -m unittest discover -s tests -v` for code changes. Tests should use independent synthetic fixtures and stay runnable without the organizer kit.
+- Run `python scripts/verify_artifacts.py` before releasing artifact changes. Refresh the manifest only after reviewing intended changes. The verifier rejects mismatches in the original participant files and the exact submission.
 - With the original kit present, run `python main.py --replay-verified` before changing or releasing numeric paths. Use `python main.py --verify` for an existing submission. Keep `docs/benchmark.json` as the frozen competition reference.
 - Compare experiments on matched chronological holdouts. Record preprocessing boundaries, date ranges, per-fold metrics, and any independent confirmation. Use public scores only as context.
-- Preserve the exact competition submission, previous attempts, data, and per-question reports locally. When testing a changed pipeline, use an isolated workspace or the read-only replay. Report numerical drift explicitly.
+- Preserve the exact competition submission, previous attempts, data, and per-question reports. When testing a changed pipeline, use an isolated workspace or the read-only replay. Report numerical drift explicitly.
 
 ## Documentation and release boundary
 
 - Update the README, changelog, and public experiment notes when a stable workflow or metric changes. Document held-out limitations and FX assumptions.
-- Keep the organizer kit, derived datasets, row-level reports, exact predictions, caches, archives, and downloaded weights outside public history. Public reports may contain aggregate results and fingerprints. Review staged content against this boundary before creating a commit.
+- The organizer kit and reviewed post-event competition artifacts are eligible for this public repository. Preserve their byte-level line endings. Pre-release and score evidence must cite the organizer, and historical metrics must remain separate from official results.
+- Keep caches, virtual environments, credentials, workstation-only metadata, regenerable runtime logs, and downloaded model/runtime binaries outside public history. Review staged content before publication.
 - Use `main` for verified changes and separate branches for major experimental work. Tag stable public snapshots with annotated semantic versions. For authorized GitHub synchronization, verify both `origin/main` and the release tag against their local objects and check the public release contents.

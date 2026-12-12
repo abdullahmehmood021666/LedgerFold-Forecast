@@ -1,0 +1,17 @@
+{
+  "rows": 250,
+  "unique_ids": 250,
+  "template_order": true,
+  "finite_answers": 250,
+  "methods": {
+    "S1": "amortization",
+    "S2": "spread_rating_asof_price_weighted",
+    "S3": "relative_factor_ridge",
+    "S4": "weighted_level_65",
+    "S5": "shared_log_macro"
+  },
+  "routing": {
+    "local_qwen": 250
+  },
+  "routing_note": "Previously verified local Qwen operations reused and checked against the final numeric estimates."
+}

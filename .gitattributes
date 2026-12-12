@@ -4,3 +4,9 @@
 *.md text eol=lf
 *.json text eol=lf
 *.yml text eol=lf
+
+# The competition artifacts are byte-exact snapshots, including CSV line endings.
+/finance-ml-challenge-participants-main/** -text
+/cleaned_data/** -text
+/reports/** -text
+/results/** -text

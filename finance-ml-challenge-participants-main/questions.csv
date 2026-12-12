@@ -1,0 +1,251 @@
+question_id,subject,entity_id,period,question
+Q001,S2,B0492,,What is the price per 100 face value of bond B0492?
+Q002,S3,PK-0005,2024Q1,"What will the % return of PK-0005 be in 2024Q1, measured from its 2023Q4 close?"
+Q003,S1,L02579,,What is the monthly payment (PKR) for loan L02579?
+Q004,S3,PK-0023,2024Q1,"What will the % return of PK-0023 be in 2024Q1, measured from its 2023Q4 close?"
+Q005,S4,PK-0144,2024Q1,"What will the revenue of PK-0144 be in 2024Q1, in PKR millions?"
+Q006,S3,PK-0032,2024Q1,"What will the % return of PK-0032 be in 2024Q1, measured from its 2023Q4 close?"
+Q007,S2,B0559,,What is the price per 100 face value of bond B0559?
+Q008,S3,PK-0046,2024Q1,"What will the % return of PK-0046 be in 2024Q1, measured from its 2023Q4 close?"
+Q009,S5,Autos,2024-03,What will sales (PKR millions) of the Autos sector be in 2024-03?
+Q010,S3,PK-0011,2024Q1,"What will the % return of PK-0011 be in 2024Q1, measured from its 2023Q4 close?"
+Q011,S1,L02620,,What is the monthly payment (PKR) for loan L02620?
+Q012,S4,PK-0082,2024Q1,"What will the revenue of PK-0082 be in 2024Q1, in PKR millions?"
+Q013,S1,L02700,,What is the monthly payment (PKR) for loan L02700?
+Q014,S5,Autos,2024-04,What will sales (PKR millions) of the Autos sector be in 2024-04?
+Q015,S1,L02458,,What is the monthly payment (PKR) for loan L02458?
+Q016,S5,Chemicals,2024-11,What will sales (PKR millions) of the Chemicals sector be in 2024-11?
+Q017,S3,PK-0090,2024Q1,"What will the % return of PK-0090 be in 2024Q1, measured from its 2023Q4 close?"
+Q018,S3,PK-0054,2024Q1,"What will the % return of PK-0054 be in 2024Q1, measured from its 2023Q4 close?"
+Q019,S5,Banking,2024-07,What will sales (PKR millions) of the Banking sector be in 2024-07?
+Q020,S1,L02496,,What is the monthly payment (PKR) for loan L02496?
+Q021,S5,Steel,2024-11,What will sales (PKR millions) of the Steel sector be in 2024-11?
+Q022,S2,B0506,,What is the price per 100 face value of bond B0506?
+Q023,S3,PK-0078,2024Q1,"What will the % return of PK-0078 be in 2024Q1, measured from its 2023Q4 close?"
+Q024,S4,PK-0026,2024Q1,"What will the revenue of PK-0026 be in 2024Q1, in PKR millions?"
+Q025,S2,B0569,,What is the price per 100 face value of bond B0569?
+Q026,S3,PK-0129,2024Q1,"What will the % return of PK-0129 be in 2024Q1, measured from its 2023Q4 close?"
+Q027,S4,PK-0032,2024Q1,"What will the revenue of PK-0032 be in 2024Q1, in PKR millions?"
+Q028,S1,L02580,,What is the monthly payment (PKR) for loan L02580?
+Q029,S1,L02575,,What is the monthly payment (PKR) for loan L02575?
+Q030,S1,L02649,,What is the monthly payment (PKR) for loan L02649?
+Q031,S3,PK-0092,2024Q1,"What will the % return of PK-0092 be in 2024Q1, measured from its 2023Q4 close?"
+Q032,S2,B0578,,What is the price per 100 face value of bond B0578?
+Q033,S4,PK-0131,2024Q1,"What will the revenue of PK-0131 be in 2024Q1, in PKR millions?"
+Q034,S5,Technology,2024-10,What will sales (PKR millions) of the Technology sector be in 2024-10?
+Q035,S2,B0493,,What is the price per 100 face value of bond B0493?
+Q036,S5,Chemicals,2024-06,What will sales (PKR millions) of the Chemicals sector be in 2024-06?
+Q037,S4,PK-0050,2024Q1,"What will the revenue of PK-0050 be in 2024Q1, in PKR millions?"
+Q038,S3,PK-0058,2024Q1,"What will the % return of PK-0058 be in 2024Q1, measured from its 2023Q4 close?"
+Q039,S1,L02414,,What is the monthly payment (PKR) for loan L02414?
+Q040,S3,PK-0056,2024Q1,"What will the % return of PK-0056 be in 2024Q1, measured from its 2023Q4 close?"
+Q041,S3,PK-0029,2024Q1,"What will the % return of PK-0029 be in 2024Q1, measured from its 2023Q4 close?"
+Q042,S5,Food,2024-06,What will sales (PKR millions) of the Food sector be in 2024-06?
+Q043,S5,Autos,2024-02,What will sales (PKR millions) of the Autos sector be in 2024-02?
+Q044,S4,PK-0107,2024Q1,"What will the revenue of PK-0107 be in 2024Q1, in PKR millions?"
+Q045,S3,PK-0049,2024Q1,"What will the % return of PK-0049 be in 2024Q1, measured from its 2023Q4 close?"
+Q046,S1,L02403,,What is the monthly payment (PKR) for loan L02403?
+Q047,S1,L02683,,What is the monthly payment (PKR) for loan L02683?
+Q048,S1,L02406,,What is the monthly payment (PKR) for loan L02406?
+Q049,S3,PK-0110,2024Q1,"What will the % return of PK-0110 be in 2024Q1, measured from its 2023Q4 close?"
+Q050,S3,PK-0066,2024Q1,"What will the % return of PK-0066 be in 2024Q1, measured from its 2023Q4 close?"
+Q051,S2,B0459,,What is the price per 100 face value of bond B0459?
+Q052,S1,L02518,,What is the monthly payment (PKR) for loan L02518?
+Q053,S2,B0533,,What is the price per 100 face value of bond B0533?
+Q054,S5,Steel,2024-04,What will sales (PKR millions) of the Steel sector be in 2024-04?
+Q055,S3,PK-0136,2024Q1,"What will the % return of PK-0136 be in 2024Q1, measured from its 2023Q4 close?"
+Q056,S2,B0465,,What is the price per 100 face value of bond B0465?
+Q057,S4,PK-0059,2024Q1,"What will the revenue of PK-0059 be in 2024Q1, in PKR millions?"
+Q058,S4,PK-0138,2024Q1,"What will the revenue of PK-0138 be in 2024Q1, in PKR millions?"
+Q059,S5,Food,2024-05,What will sales (PKR millions) of the Food sector be in 2024-05?
+Q060,S3,PK-0003,2024Q1,"What will the % return of PK-0003 be in 2024Q1, measured from its 2023Q4 close?"
+Q061,S5,Oil & Gas,2024-03,What will sales (PKR millions) of the Oil & Gas sector be in 2024-03?
+Q062,S5,Power,2024-03,What will sales (PKR millions) of the Power sector be in 2024-03?
+Q063,S5,Technology,2024-03,What will sales (PKR millions) of the Technology sector be in 2024-03?
+Q064,S2,B0582,,What is the price per 100 face value of bond B0582?
+Q065,S2,B0538,,What is the price per 100 face value of bond B0538?
+Q066,S5,Oil & Gas,2024-11,What will sales (PKR millions) of the Oil & Gas sector be in 2024-11?
+Q067,S1,L02401,,What is the monthly payment (PKR) for loan L02401?
+Q068,S4,PK-0060,2024Q1,"What will the revenue of PK-0060 be in 2024Q1, in PKR millions?"
+Q069,S2,B0597,,What is the price per 100 face value of bond B0597?
+Q070,S5,Oil & Gas,2024-04,What will sales (PKR millions) of the Oil & Gas sector be in 2024-04?
+Q071,S4,PK-0008,2024Q1,"What will the revenue of PK-0008 be in 2024Q1, in PKR millions?"
+Q072,S5,Autos,2024-07,What will sales (PKR millions) of the Autos sector be in 2024-07?
+Q073,S3,PK-0039,2024Q1,"What will the % return of PK-0039 be in 2024Q1, measured from its 2023Q4 close?"
+Q074,S3,PK-0013,2024Q1,"What will the % return of PK-0013 be in 2024Q1, measured from its 2023Q4 close?"
+Q075,S3,PK-0061,2024Q1,"What will the % return of PK-0061 be in 2024Q1, measured from its 2023Q4 close?"
+Q076,S3,PK-0083,2024Q1,"What will the % return of PK-0083 be in 2024Q1, measured from its 2023Q4 close?"
+Q077,S4,PK-0001,2024Q1,"What will the revenue of PK-0001 be in 2024Q1, in PKR millions?"
+Q078,S4,PK-0080,2024Q1,"What will the revenue of PK-0080 be in 2024Q1, in PKR millions?"
+Q079,S2,B0562,,What is the price per 100 face value of bond B0562?
+Q080,S2,B0502,,What is the price per 100 face value of bond B0502?
+Q081,S5,Power,2024-02,What will sales (PKR millions) of the Power sector be in 2024-02?
+Q082,S4,PK-0119,2024Q1,"What will the revenue of PK-0119 be in 2024Q1, in PKR millions?"
+Q083,S1,L02680,,What is the monthly payment (PKR) for loan L02680?
+Q084,S5,Chemicals,2024-01,What will sales (PKR millions) of the Chemicals sector be in 2024-01?
+Q085,S4,PK-0069,2024Q1,"What will the revenue of PK-0069 be in 2024Q1, in PKR millions?"
+Q086,S2,B0526,,What is the price per 100 face value of bond B0526?
+Q087,S2,B0591,,What is the price per 100 face value of bond B0591?
+Q088,S5,Technology,2024-02,What will sales (PKR millions) of the Technology sector be in 2024-02?
+Q089,S2,B0567,,What is the price per 100 face value of bond B0567?
+Q090,S4,PK-0049,2024Q1,"What will the revenue of PK-0049 be in 2024Q1, in PKR millions?"
+Q091,S1,L02537,,What is the monthly payment (PKR) for loan L02537?
+Q092,S4,PK-0142,2024Q1,"What will the revenue of PK-0142 be in 2024Q1, in PKR millions?"
+Q093,S5,Technology,2024-12,What will sales (PKR millions) of the Technology sector be in 2024-12?
+Q094,S1,L02543,,What is the monthly payment (PKR) for loan L02543?
+Q095,S2,B0530,,What is the price per 100 face value of bond B0530?
+Q096,S3,PK-0047,2024Q1,"What will the % return of PK-0047 be in 2024Q1, measured from its 2023Q4 close?"
+Q097,S2,B0452,,What is the price per 100 face value of bond B0452?
+Q098,S1,L02526,,What is the monthly payment (PKR) for loan L02526?
+Q099,S1,L02491,,What is the monthly payment (PKR) for loan L02491?
+Q100,S1,L02602,,What is the monthly payment (PKR) for loan L02602?
+Q101,S3,PK-0002,2024Q1,"What will the % return of PK-0002 be in 2024Q1, measured from its 2023Q4 close?"
+Q102,S3,PK-0124,2024Q1,"What will the % return of PK-0124 be in 2024Q1, measured from its 2023Q4 close?"
+Q103,S2,B0596,,What is the price per 100 face value of bond B0596?
+Q104,S1,L02692,,What is the monthly payment (PKR) for loan L02692?
+Q105,S1,L02440,,What is the monthly payment (PKR) for loan L02440?
+Q106,S3,PK-0038,2024Q1,"What will the % return of PK-0038 be in 2024Q1, measured from its 2023Q4 close?"
+Q107,S5,Pharma,2024-02,What will sales (PKR millions) of the Pharma sector be in 2024-02?
+Q108,S4,PK-0127,2024Q1,"What will the revenue of PK-0127 be in 2024Q1, in PKR millions?"
+Q109,S5,Pharma,2024-11,What will sales (PKR millions) of the Pharma sector be in 2024-11?
+Q110,S1,L02474,,What is the monthly payment (PKR) for loan L02474?
+Q111,S4,PK-0126,2024Q1,"What will the revenue of PK-0126 be in 2024Q1, in PKR millions?"
+Q112,S3,PK-0084,2024Q1,"What will the % return of PK-0084 be in 2024Q1, measured from its 2023Q4 close?"
+Q113,S3,PK-0074,2024Q1,"What will the % return of PK-0074 be in 2024Q1, measured from its 2023Q4 close?"
+Q114,S4,PK-0147,2024Q1,"What will the revenue of PK-0147 be in 2024Q1, in PKR millions?"
+Q115,S3,PK-0060,2024Q1,"What will the % return of PK-0060 be in 2024Q1, measured from its 2023Q4 close?"
+Q116,S3,PK-0037,2024Q1,"What will the % return of PK-0037 be in 2024Q1, measured from its 2023Q4 close?"
+Q117,S4,PK-0135,2024Q1,"What will the revenue of PK-0135 be in 2024Q1, in PKR millions?"
+Q118,S1,L02407,,What is the monthly payment (PKR) for loan L02407?
+Q119,S4,PK-0098,2024Q1,"What will the revenue of PK-0098 be in 2024Q1, in PKR millions?"
+Q120,S4,PK-0109,2024Q1,"What will the revenue of PK-0109 be in 2024Q1, in PKR millions?"
+Q121,S3,PK-0117,2024Q1,"What will the % return of PK-0117 be in 2024Q1, measured from its 2023Q4 close?"
+Q122,S2,B0519,,What is the price per 100 face value of bond B0519?
+Q123,S2,B0476,,What is the price per 100 face value of bond B0476?
+Q124,S2,B0528,,What is the price per 100 face value of bond B0528?
+Q125,S4,PK-0055,2024Q1,"What will the revenue of PK-0055 be in 2024Q1, in PKR millions?"
+Q126,S5,Power,2024-08,What will sales (PKR millions) of the Power sector be in 2024-08?
+Q127,S2,B0558,,What is the price per 100 face value of bond B0558?
+Q128,S2,B0518,,What is the price per 100 face value of bond B0518?
+Q129,S5,Textile,2024-03,What will sales (PKR millions) of the Textile sector be in 2024-03?
+Q130,S3,PK-0040,2024Q1,"What will the % return of PK-0040 be in 2024Q1, measured from its 2023Q4 close?"
+Q131,S2,B0523,,What is the price per 100 face value of bond B0523?
+Q132,S1,L02650,,What is the monthly payment (PKR) for loan L02650?
+Q133,S1,L02556,,What is the monthly payment (PKR) for loan L02556?
+Q134,S3,PK-0044,2024Q1,"What will the % return of PK-0044 be in 2024Q1, measured from its 2023Q4 close?"
+Q135,S5,Chemicals,2024-07,What will sales (PKR millions) of the Chemicals sector be in 2024-07?
+Q136,S3,PK-0131,2024Q1,"What will the % return of PK-0131 be in 2024Q1, measured from its 2023Q4 close?"
+Q137,S4,PK-0083,2024Q1,"What will the revenue of PK-0083 be in 2024Q1, in PKR millions?"
+Q138,S1,L02550,,What is the monthly payment (PKR) for loan L02550?
+Q139,S3,PK-0080,2024Q1,"What will the % return of PK-0080 be in 2024Q1, measured from its 2023Q4 close?"
+Q140,S3,PK-0122,2024Q1,"What will the % return of PK-0122 be in 2024Q1, measured from its 2023Q4 close?"
+Q141,S4,PK-0079,2024Q1,"What will the revenue of PK-0079 be in 2024Q1, in PKR millions?"
+Q142,S3,PK-0141,2024Q1,"What will the % return of PK-0141 be in 2024Q1, measured from its 2023Q4 close?"
+Q143,S1,L02691,,What is the monthly payment (PKR) for loan L02691?
+Q144,S5,Pharma,2024-12,What will sales (PKR millions) of the Pharma sector be in 2024-12?
+Q145,S3,PK-0022,2024Q1,"What will the % return of PK-0022 be in 2024Q1, measured from its 2023Q4 close?"
+Q146,S4,PK-0034,2024Q1,"What will the revenue of PK-0034 be in 2024Q1, in PKR millions?"
+Q147,S5,Fertilizer,2024-11,What will sales (PKR millions) of the Fertilizer sector be in 2024-11?
+Q148,S5,Chemicals,2024-04,What will sales (PKR millions) of the Chemicals sector be in 2024-04?
+Q149,S1,L02437,,What is the monthly payment (PKR) for loan L02437?
+Q150,S5,Fertilizer,2024-08,What will sales (PKR millions) of the Fertilizer sector be in 2024-08?
+Q151,S5,Banking,2024-09,What will sales (PKR millions) of the Banking sector be in 2024-09?
+Q152,S2,B0599,,What is the price per 100 face value of bond B0599?
+Q153,S5,Textile,2024-08,What will sales (PKR millions) of the Textile sector be in 2024-08?
+Q154,S5,Autos,2024-12,What will sales (PKR millions) of the Autos sector be in 2024-12?
+Q155,S3,PK-0008,2024Q1,"What will the % return of PK-0008 be in 2024Q1, measured from its 2023Q4 close?"
+Q156,S4,PK-0011,2024Q1,"What will the revenue of PK-0011 be in 2024Q1, in PKR millions?"
+Q157,S4,PK-0101,2024Q1,"What will the revenue of PK-0101 be in 2024Q1, in PKR millions?"
+Q158,S1,L02417,,What is the monthly payment (PKR) for loan L02417?
+Q159,S1,L02444,,What is the monthly payment (PKR) for loan L02444?
+Q160,S4,PK-0056,2024Q1,"What will the revenue of PK-0056 be in 2024Q1, in PKR millions?"
+Q161,S1,L02495,,What is the monthly payment (PKR) for loan L02495?
+Q162,S2,B0532,,What is the price per 100 face value of bond B0532?
+Q163,S2,B0520,,What is the price per 100 face value of bond B0520?
+Q164,S5,Technology,2024-08,What will sales (PKR millions) of the Technology sector be in 2024-08?
+Q165,S4,PK-0007,2024Q1,"What will the revenue of PK-0007 be in 2024Q1, in PKR millions?"
+Q166,S5,Technology,2024-05,What will sales (PKR millions) of the Technology sector be in 2024-05?
+Q167,S2,B0514,,What is the price per 100 face value of bond B0514?
+Q168,S2,B0461,,What is the price per 100 face value of bond B0461?
+Q169,S1,L02588,,What is the monthly payment (PKR) for loan L02588?
+Q170,S2,B0557,,What is the price per 100 face value of bond B0557?
+Q171,S2,B0501,,What is the price per 100 face value of bond B0501?
+Q172,S2,B0508,,What is the price per 100 face value of bond B0508?
+Q173,S5,Oil & Gas,2024-12,What will sales (PKR millions) of the Oil & Gas sector be in 2024-12?
+Q174,S2,B0548,,What is the price per 100 face value of bond B0548?
+Q175,S1,L02541,,What is the monthly payment (PKR) for loan L02541?
+Q176,S1,L02493,,What is the monthly payment (PKR) for loan L02493?
+Q177,S2,B0495,,What is the price per 100 face value of bond B0495?
+Q178,S4,PK-0025,2024Q1,"What will the revenue of PK-0025 be in 2024Q1, in PKR millions?"
+Q179,S2,B0487,,What is the price per 100 face value of bond B0487?
+Q180,S2,B0592,,What is the price per 100 face value of bond B0592?
+Q181,S1,L02420,,What is the monthly payment (PKR) for loan L02420?
+Q182,S2,B0566,,What is the price per 100 face value of bond B0566?
+Q183,S5,Banking,2024-06,What will sales (PKR millions) of the Banking sector be in 2024-06?
+Q184,S5,Power,2024-06,What will sales (PKR millions) of the Power sector be in 2024-06?
+Q185,S2,B0483,,What is the price per 100 face value of bond B0483?
+Q186,S1,L02494,,What is the monthly payment (PKR) for loan L02494?
+Q187,S1,L02409,,What is the monthly payment (PKR) for loan L02409?
+Q188,S1,L02419,,What is the monthly payment (PKR) for loan L02419?
+Q189,S3,PK-0055,2024Q1,"What will the % return of PK-0055 be in 2024Q1, measured from its 2023Q4 close?"
+Q190,S1,L02681,,What is the monthly payment (PKR) for loan L02681?
+Q191,S4,PK-0068,2024Q1,"What will the revenue of PK-0068 be in 2024Q1, in PKR millions?"
+Q192,S3,PK-0127,2024Q1,"What will the % return of PK-0127 be in 2024Q1, measured from its 2023Q4 close?"
+Q193,S3,PK-0096,2024Q1,"What will the % return of PK-0096 be in 2024Q1, measured from its 2023Q4 close?"
+Q194,S5,Cement,2024-07,What will sales (PKR millions) of the Cement sector be in 2024-07?
+Q195,S2,B0570,,What is the price per 100 face value of bond B0570?
+Q196,S2,B0594,,What is the price per 100 face value of bond B0594?
+Q197,S3,PK-0042,2024Q1,"What will the % return of PK-0042 be in 2024Q1, measured from its 2023Q4 close?"
+Q198,S4,PK-0029,2024Q1,"What will the revenue of PK-0029 be in 2024Q1, in PKR millions?"
+Q199,S1,L02545,,What is the monthly payment (PKR) for loan L02545?
+Q200,S1,L02672,,What is the monthly payment (PKR) for loan L02672?
+Q201,S4,PK-0064,2024Q1,"What will the revenue of PK-0064 be in 2024Q1, in PKR millions?"
+Q202,S4,PK-0121,2024Q1,"What will the revenue of PK-0121 be in 2024Q1, in PKR millions?"
+Q203,S3,PK-0109,2024Q1,"What will the % return of PK-0109 be in 2024Q1, measured from its 2023Q4 close?"
+Q204,S5,Pharma,2024-01,What will sales (PKR millions) of the Pharma sector be in 2024-01?
+Q205,S5,Textile,2024-11,What will sales (PKR millions) of the Textile sector be in 2024-11?
+Q206,S4,PK-0123,2024Q1,"What will the revenue of PK-0123 be in 2024Q1, in PKR millions?"
+Q207,S1,L02661,,What is the monthly payment (PKR) for loan L02661?
+Q208,S2,B0489,,What is the price per 100 face value of bond B0489?
+Q209,S1,L02533,,What is the monthly payment (PKR) for loan L02533?
+Q210,S5,Fertilizer,2024-12,What will sales (PKR millions) of the Fertilizer sector be in 2024-12?
+Q211,S5,Cement,2024-10,What will sales (PKR millions) of the Cement sector be in 2024-10?
+Q212,S3,PK-0031,2024Q1,"What will the % return of PK-0031 be in 2024Q1, measured from its 2023Q4 close?"
+Q213,S2,B0535,,What is the price per 100 face value of bond B0535?
+Q214,S3,PK-0082,2024Q1,"What will the % return of PK-0082 be in 2024Q1, measured from its 2023Q4 close?"
+Q215,S4,PK-0014,2024Q1,"What will the revenue of PK-0014 be in 2024Q1, in PKR millions?"
+Q216,S5,Oil & Gas,2024-01,What will sales (PKR millions) of the Oil & Gas sector be in 2024-01?
+Q217,S4,PK-0117,2024Q1,"What will the revenue of PK-0117 be in 2024Q1, in PKR millions?"
+Q218,S4,PK-0070,2024Q1,"What will the revenue of PK-0070 be in 2024Q1, in PKR millions?"
+Q219,S5,Power,2024-10,What will sales (PKR millions) of the Power sector be in 2024-10?
+Q220,S4,PK-0092,2024Q1,"What will the revenue of PK-0092 be in 2024Q1, in PKR millions?"
+Q221,S4,PK-0051,2024Q1,"What will the revenue of PK-0051 be in 2024Q1, in PKR millions?"
+Q222,S5,Pharma,2024-10,What will sales (PKR millions) of the Pharma sector be in 2024-10?
+Q223,S3,PK-0104,2024Q1,"What will the % return of PK-0104 be in 2024Q1, measured from its 2023Q4 close?"
+Q224,S4,PK-0045,2024Q1,"What will the revenue of PK-0045 be in 2024Q1, in PKR millions?"
+Q225,S1,L02504,,What is the monthly payment (PKR) for loan L02504?
+Q226,S1,L02582,,What is the monthly payment (PKR) for loan L02582?
+Q227,S4,PK-0063,2024Q1,"What will the revenue of PK-0063 be in 2024Q1, in PKR millions?"
+Q228,S1,L02454,,What is the monthly payment (PKR) for loan L02454?
+Q229,S4,PK-0145,2024Q1,"What will the revenue of PK-0145 be in 2024Q1, in PKR millions?"
+Q230,S2,B0490,,What is the price per 100 face value of bond B0490?
+Q231,S4,PK-0140,2024Q1,"What will the revenue of PK-0140 be in 2024Q1, in PKR millions?"
+Q232,S5,Technology,2024-07,What will sales (PKR millions) of the Technology sector be in 2024-07?
+Q233,S5,Autos,2024-10,What will sales (PKR millions) of the Autos sector be in 2024-10?
+Q234,S4,PK-0057,2024Q1,"What will the revenue of PK-0057 be in 2024Q1, in PKR millions?"
+Q235,S3,PK-0016,2024Q1,"What will the % return of PK-0016 be in 2024Q1, measured from its 2023Q4 close?"
+Q236,S5,Steel,2024-07,What will sales (PKR millions) of the Steel sector be in 2024-07?
+Q237,S4,PK-0111,2024Q1,"What will the revenue of PK-0111 be in 2024Q1, in PKR millions?"
+Q238,S4,PK-0084,2024Q1,"What will the revenue of PK-0084 be in 2024Q1, in PKR millions?"
+Q239,S1,L02559,,What is the monthly payment (PKR) for loan L02559?
+Q240,S5,Textile,2024-05,What will sales (PKR millions) of the Textile sector be in 2024-05?
+Q241,S1,L02468,,What is the monthly payment (PKR) for loan L02468?
+Q242,S2,B0524,,What is the price per 100 face value of bond B0524?
+Q243,S2,B0525,,What is the price per 100 face value of bond B0525?
+Q244,S3,PK-0073,2024Q1,"What will the % return of PK-0073 be in 2024Q1, measured from its 2023Q4 close?"
+Q245,S2,B0475,,What is the price per 100 face value of bond B0475?
+Q246,S4,PK-0062,2024Q1,"What will the revenue of PK-0062 be in 2024Q1, in PKR millions?"
+Q247,S2,B0579,,What is the price per 100 face value of bond B0579?
+Q248,S2,B0573,,What is the price per 100 face value of bond B0573?
+Q249,S1,L02476,,What is the monthly payment (PKR) for loan L02476?
+Q250,S3,PK-0125,2024Q1,"What will the % return of PK-0125 be in 2024Q1, measured from its 2023Q4 close?"

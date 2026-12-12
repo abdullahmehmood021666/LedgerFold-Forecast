@@ -1,6 +1,6 @@
 # Experiments and data audit
 
-LedgerFold was built for the Bahria University Tech Week Finance ML Challenge. The benchmark contains five separate prediction objectives. This report summarizes development decisions and aggregate evidence. The [manifest](benchmark.json) records the final selected methods and the original kit revision.
+LedgerFold Forecast was built for the Bahria University Tech Week Finance ML Challenge. The benchmark contains five separate prediction objectives. This report summarizes development decisions and aggregate evidence. The [manifest](benchmark.json) records the final selected methods and the original kit revision.
 
 ## Model development
 
@@ -40,8 +40,10 @@ The final local audit counted 20 distinct findings: 18 data traps or leakage and
 | Untrusted notes and historical labels | Six instruction-like notes. The unified data includes historical targets for analysis | Omit analyst notes and expose only allowlisted context fields to the optional router. |
 | Coverage shifts | All 150 forecast bonds are March-dated. Forecast FX exceeds historical support in 11 of 12 months | Check season-matched bond evidence and report macro extrapolation. |
 
-S4 has no independent PKR historical labels for USD filers. Quarter-average USD/PKR is a documented proxy. Statement publication dates and the evaluation service's exact FX convention are unavailable. The local project retains the full evidence behind the deduplicated inventory.
+S4 has no independent PKR historical labels for USD filers. Quarter-average USD/PKR is a documented proxy. Statement publication dates and the evaluation service's exact FX convention are unavailable. The [numbered data-trap inventory](../results/data_traps.txt) gives the full evidence.
 
-## Publication scope
+## Official result and publication scope
 
-The organizer’s public participant kit has no declared license and includes rules for competition submission. This repository links to the organizer’s revision and records input fingerprints, rather than copying the kit. The release contains original implementation and aggregate metrics. Organizer files, cleaned and unified datasets, submissions, per-question diagnostics, audits containing source rows, archives, caches, and model binaries stay local. Third-party runtimes and model weights come from their own distributors. [Participant kit](https://github.com/WaqasIshaque1/finance-ml-challenge-participants/tree/6a5e06a9917285b0f70bedf268ffe38997234bad)
+Anonymous placed 10th of 21 on the official final private leaderboard with a displayed score of 0.1775. First place scored 0.1612, a displayed gap of 0.0163 or 10.11%. The organizer uses a 35-question private holdout per subject and the Anonymous row displays a −9% write-up adjustment. Historical holdout errors above use training-era time splits without that adjustment. [Organizer leaderboard](https://aws-sbgbu.com/events/tech-week/submissions)
+
+Release 1.1.0 includes the organizer kit and competition artifacts with post-event publication permission. Model weights and runtime binaries come from their own distributors. [Artifact inventory](artifacts.md) · [Pinned upstream kit](https://github.com/WaqasIshaque1/finance-ml-challenge-participants/tree/6a5e06a9917285b0f70bedf268ffe38997234bad)
